@@ -1,0 +1,52 @@
+
+body {
+  font-family: Arial, sans-serif;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 0 20px;
+  background: #fff;
+  color: #222;
+}
+
+body.dark {
+  background: #222;
+  color: #eee;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+input {
+  flex: 1;
+  padding: 8px;
+  font-size: 1rem;
+}
+
+button {
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+#result {
+  margin-top: 20px;
+}
+
+.error {
+  color: red;
+}
+
+.saved {
+  background: yellow;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  cursor: pointer;
+  margin-bottom: 5px;
+}
